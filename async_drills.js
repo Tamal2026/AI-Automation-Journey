@@ -1,5 +1,5 @@
 function takeOrder(next) {
   setTimeout(() => {
-   
+})
 }
 
